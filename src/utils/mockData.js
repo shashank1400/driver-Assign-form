@@ -1,0 +1,80 @@
+export const mockDeliveries = [
+  {
+    id: 'DEL001',
+    trackingNumber: 'TRK-2024-001',
+    customer: 'ABC Electronics Store',
+    destination: '123 Main St, New York, NY 10001',
+    status: 'pending',
+    priority: 'high',
+    weight: '2.5 kg',
+    dueDate: '2024-01-15T14:00:00Z',
+    createdAt: '2024-01-10T08:00:00Z',
+    lastUpdated: '2024-01-10T08:00:00Z',
+    notes: 'Fragile items - handle with care. Customer prefers morning delivery.'
+  },
+  {
+    id: 'DEL002',
+    trackingNumber: 'TRK-2024-002',
+    customer: 'XYZ Fashion Boutique',
+    destination: '456 Oak Ave, Brooklyn, NY 11201',
+    status: 'in-transit',
+    priority: 'medium',
+    weight: '1.8 kg',
+    dueDate: '2024-01-14T16:30:00Z',
+    createdAt: '2024-01-09T10:15:00Z',
+    lastUpdated: '2024-01-12T09:30:00Z',
+    notes: 'Second-floor delivery. Ring buzzer #2B.'
+  },
+  {
+    id: 'DEL003',
+    trackingNumber: 'TRK-2024-003',
+    customer: 'Tech Solutions Inc.',
+    destination: '789 Pine St, Manhattan, NY 10016',
+    status: 'shipped',
+    priority: 'low',
+    weight: '5.2 kg',
+    dueDate: '2024-01-16T12:00:00Z',
+    createdAt: '2024-01-08T14:20:00Z',
+    lastUpdated: '2024-01-11T15:45:00Z',
+    notes: 'Office building delivery. Contact reception desk.'
+  },
+  {
+    id: 'DEL004',
+    trackingNumber: 'TRK-2024-004',
+    customer: 'Green Garden Supplies',
+    destination: '321 Elm St, Queens, NY 11368',
+    status: 'delivered',
+    priority: 'medium',
+    weight: '3.7 kg',
+    dueDate: '2024-01-12T11:00:00Z',
+    createdAt: '2024-01-07T09:00:00Z',
+    lastUpdated: '2024-01-12T10:45:00Z',
+    notes: 'Delivered successfully to warehouse manager.'
+  },
+  {
+    id: 'DEL005',
+    trackingNumber: 'TRK-2024-005',
+    customer: 'Metro Coffee Roasters',
+    destination: '654 Broadway, Bronx, NY 10451',
+    status: 'pending',
+    priority: 'high',
+    weight: '8.1 kg',
+    dueDate: '2024-01-15T08:00:00Z',
+    createdAt: '2024-01-10T16:30:00Z',
+    lastUpdated: '2024-01-10T16:30:00Z',
+    notes: 'Early morning delivery preferred. Coffee beans - keep dry.'
+  },
+  {
+    id: 'DEL006',
+    trackingNumber: 'TRK-2024-006',
+    customer: 'Family Pharmacy',
+    destination: '987 Cedar Ave, Staten Island, NY 10301',
+    status: 'in-transit',
+    priority: 'high',
+    weight: '0.8 kg',
+    dueDate: '2024-01-14T13:00:00Z',
+    createdAt: '2024-01-09T12:00:00Z',
+    lastUpdated: '2024-01-12T11:15:00Z',
+    notes: 'Medical supplies - temperature sensitive. Keep refrigerated.'
+  }
+];
